@@ -2,7 +2,9 @@
 
 I enjoy playing with and building things that inspire me.
 
-📫 How to reach me: brianbinhle@gmail.com
+📫 How to reach me: 
+* [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/brian-binh-le/)
+* brianbinhle@gmail.com
 
 ## 🛠 Skills
 
