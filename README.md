@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hi,+I'm+Brian;Welcome+to+my+GitHub)](https://git.io/typing-svg)
 
-## 💬 About me
+## 🚀 About Me
 I enjoy playing with and building things that inspire me.
 
 📫 How to reach me: 
