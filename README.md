@@ -37,4 +37,4 @@ I enjoy playing with and building things that inspire me.
 </span>
 
 ## 🌐 Personal Website
-[Link](https://brianbinhle.vercel.app)
+https://brianbinhle.vercel.app
