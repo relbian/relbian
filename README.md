@@ -35,3 +35,6 @@ I enjoy playing with and building things that inspire me.
   <img src="https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white">
   <img src="https://img.shields.io/badge/SQLite-%2307405e.svg?logo=sqlite&logoColor=white">
 </span>
+
+## 🌐 Personal Website
+[Link](https://brianbinhle.vercel.app)
